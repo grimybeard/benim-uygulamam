@@ -1,0 +1,25 @@
+KELIME AVCISI BOT - Windows kurulumu
+=====================================
+
+Gerekenler:
+  1) Node.js (LTS)  -> https://nodejs.org
+  2) PostgreSQL     -> zaten kurulu (pgAdmin 4 ile gelen)
+
+Calistirma:
+  1) Zip dosyasini bir klasore cikar (ornegin C:\kelime-bot).
+     Zip'in icinden calistirma, once "Tumunu ayikla" yap.
+  2) "baslat.bat" dosyasina cift tikla.
+  3) Ilk seferde PostgreSQL sifren sorulur. Yaz, Enter'a bas.
+     Veritabani ve ayarlar otomatik olusur.
+  4) Pencerede "Bot calisiyor" yazinca tarayicida ac:
+       http://localhost:3000
+
+Sonraki kullanimlarda yine sadece "baslat.bat" dosyasina cift tikla.
+Bot calisirken siyah pencereyi kapatma; kapatirsan bot durur.
+
+Sorun olursa:
+  - "Baglanilamadi" hatasi: sifre yanlis ya da PostgreSQL servisi kapali.
+    Windows'ta "Hizmetler" (services.msc) icinde "postgresql-x64-..." calisiyor olmali.
+  - Sifreyi yeniden girmek icin klasordeki ".env" dosyasini sil ve baslat.bat'i tekrar calistir.
+  - pgAdmin 4'te kelime_bot > Schemas > public > Tables altinda
+    "words" ve "rounds" tablolarini gorebilirsin.
